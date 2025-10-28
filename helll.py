@@ -1,1 +1,1 @@
-print ("melo")
+printf("melo")
